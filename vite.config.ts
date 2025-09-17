@@ -11,4 +11,9 @@ export default defineConfig({
     reactRouter(),
     tsconfigPaths(),
   ],
+  resolve: {
+    alias: {
+      ulid: "node_modules/ulid/dist/browser/index.js",
+    },
+  },
 });
